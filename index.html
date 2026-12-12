@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Lume Beauty Studio — салон краси з онлайн-записом</title>
+<meta name="description" content="Lume Beauty Studio: нігті, брови й вії, волосся, макіяж. Онлайн-запис за хвилину. Демо-концепт.">
+<meta name="theme-color" content="#F3DDD5">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@500;600&family=Manrope:wght@500;700&family=Oswald:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script type="module" src="script.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">До змісту</a>
+
+<header class="hdr">
+  <a class="logo" href="#top" aria-label="Lume Beauty Studio — на початок"><b>LUME</b><i>Beauty Studio</i></a>
+  <nav class="nav" id="nav" aria-label="Головне меню">
+    <a href="#services">Послуги</a><a href="#works">Роботи</a><a href="#masters">Майстри</a><a href="#contacts">Контакти</a>
+  </nav>
+  <button class="btn btn--rose hdr__cta" type="button" data-book>Записатися</button>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Меню"><span></span><span></span></button>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="h1">
+    <div class="hero__ghost" aria-hidden="true">LUME</div>
+    <figure class="hero__media photo">
+      <img src="images/herp.jpg" width="512" height="768" alt="Ніжний манікюр пастельних відтінків" fetchpriority="high">
+    </figure>
+    <div class="hero__badge" aria-hidden="true">
+      <svg viewBox="0 0 100 100"><defs><path id="ring" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0"/></defs><text><textPath href="#ring">Тренд сезону · Нові образи · </textPath></text></svg>
+      <b>Нові<br>образи</b>
+    </div>
+
+    <div class="hero__body">
+      <p class="tag">Ласкаво просимо до Lume ✦</p>
+      <h1 id="h1">Твоя краса.<br><em>Твій стиль.</em></h1>
+      <p class="hero__sub">Нігті. Брови й вії. Волосся. Макіяж.</p>
+      <div class="hero__cta">
+        <button class="btn btn--dark btn--lg" type="button" data-book>Записатися онлайн</button>
+        <a class="btn btn--rose btn--lg" href="#services">Послуги та ціни</a>
+      </div>
+      <ul class="stats">
+        <li><b data-count="1200" data-suffix="+">1 200+</b><span>клієнток</span></li>
+        <li><b data-count="8">8</b><span>років досвіду</span></li>
+        <li><b data-count="4">4</b><span>напрями краси</span></li>
+      </ul>
+    </div>
+
+    <div class="strip" role="list">
+      <div role="listitem"><small>Рейтинг</small><b><span class="star" aria-hidden="true">★</span> 4,9 · 312 відгуків</b></div>
+      <div role="listitem"><small>Години роботи</small><b>Щодня 10:00–20:00</b></div>
+      <div role="listitem"><small>Адреса</small><b>вул. Квіткова, 12, Вінниця</b></div>
+    </div>
+  </section>
+  <section class="sec" id="services" data-ghost="Послуги" aria-labelledby="t-s">
+    <p class="tag" data-rv>Наші послуги ✦</p>
+    <h2 id="t-s" data-rv>Послуги та ціни</h2>
+    <div class="tabs" role="tablist" aria-label="Категорії послуг" data-lenis-prevent></div>
+    <div class="panels" id="panels"></div>
+  </section>
+
+  <section class="sec" id="works" data-ghost="Роботи" aria-labelledby="t-w">
+    <p class="tag" data-rv>Роботи ✦</p>
+    <h2 id="t-w" data-rv>Наші роботи</h2>
+    <div class="works" id="works-grid"></div>
+  </section>
+
+  <section class="sec sec--b" id="beforeafter" data-ghost="До/після" aria-labelledby="t-b">
+    <div class="split">
+      <div>
+        <p class="tag" data-rv>До / після ✦</p>
+        <h2 id="t-b" data-rv>Справжні перетворення</h2>
+        <p class="lead" data-rv>Потягніть повзунок, щоб побачити різницю: колір і укладка за один візит.</p>
+        <button class="btn btn--dark btn--lg" type="button" data-book data-service="h3" data-rv>Хочу так само</button>
+      </div>
+      <div>
+        <div class="ba photo" id="ba">
+          <div class="ba__a"><img src="images/before-after.jpg" width="735" height="985" loading="lazy" alt="Волосся після фарбування: світло-русяве з теплими пасмами"></div>
+          <div class="ba__b"><img src="images/before-after.jpg" width="735" height="985" loading="lazy" alt=""></div>
+          <div class="ba__h" role="slider" tabindex="0" aria-label="Порівняння до і після" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><span aria-hidden="true">⇆</span></div>
+        </div>
+        <div class="ba__cap"><span>До</span><span>Після</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="masters" data-ghost="Майстри" aria-labelledby="t-m">
+    <p class="tag" data-rv>Команда ✦</p>
+    <h2 id="t-m" data-rv>Наші майстри</h2>
+    <div class="masters" id="masters-grid"></div>
+  </section>
+
+  <section class="sec sec--b" id="booking" data-ghost="Запис" aria-labelledby="t-k">
+    <p class="tag" data-rv>Онлайн-запис ✦</p>
+    <h2 id="t-k" data-rv>Запис онлайн</h2>
+    <div class="bk" id="bk"></div>
+  </section>
+
+  <section class="sec" id="reviews" data-ghost="Відгуки" aria-labelledby="t-r">
+    <p class="tag" data-rv>Відгуки ✦</p>
+    <h2 id="t-r" data-rv>Нас люблять</h2>
+    <div class="rv" id="rv" tabindex="0" aria-label="Відгуки клієнток" data-lenis-prevent></div>
+    <div class="rv__nav">
+      <button class="rv__b" type="button" data-d="-1" aria-label="Попередній відгук">←</button>
+      <button class="rv__b" type="button" data-d="1" aria-label="Наступний відгук">→</button>
+    </div>
+  </section>
+
+  <section class="sec" id="contacts" data-ghost="Контакти" aria-labelledby="t-c">
+    <p class="tag" data-rv>Контакти ✦</p>
+    <h2 id="t-c" data-rv>Як нас знайти</h2>
+    <div class="contacts">
+      <div class="cinfo" data-rv>
+        <dl>
+          <div><dt>Адреса</dt><dd>вул. Квіткова, 12, Вінниця</dd></div>
+          <div><dt>Години роботи</dt><dd>Щодня 10:00–20:00</dd></div>
+          <div><dt>Телефон</dt><dd><a href="tel:+380430000000">+38 (043) 000-00-00</a></dd></div>
+          <div><dt>Instagram</dt><dd><a href="https://instagram.com/" target="_blank" rel="noopener">@lume.beauty.demo</a></dd></div>
+          <div><dt>Telegram</dt><dd><a href="https://t.me/" target="_blank" rel="noopener">@lume_beauty_demo</a></dd></div>
+        </dl>
+        <div class="cbtns">
+          <a class="btn btn--dark btn--lg" href="tel:+380430000000">Подзвонити</a>
+          <a class="btn btn--rose btn--lg" id="route" href="#contacts" target="_blank" rel="noopener">Прокласти маршрут</a>
+        </div>
+      </div>
+      <div class="cmedia">
+        <div class="cphoto photo fill" data-rv><img src="images/about.jpg" width="736" height="1104" loading="lazy" alt="Інтер’єр студії: рожеві крісла, дзеркала з підсвіткою"></div>
+        <div class="map" data-rv>
+          <svg viewBox="0 0 400 250" role="img" aria-label="Схема розташування студії" preserveAspectRatio="xMidYMid slice">
+            <rect width="400" height="250" style="fill:var(--blush)"/>
+            <g style="fill:none;stroke:var(--cream);stroke-width:14;stroke-linecap:round"><path d="M-10 70L410 40M-10 190L410 160M120-10L150 260M290-10L270 260"/></g>
+            <g style="fill:none;stroke:var(--rose-soft);stroke-width:5"><path d="M-10 130L410 110M210-10L215 260"/></g>
+            <circle cx="215" cy="118" r="26" style="fill:var(--rose);opacity:.4"/><circle cx="215" cy="118" r="11" style="fill:var(--espresso)"/><circle cx="215" cy="118" r="4" style="fill:var(--cream)"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="ftr">
+  <p class="ftr__logo"><b>LUME</b> <i>Beauty Studio</i></p>
+  <p>Демо-концепт · вигадані назви, ціни й адреса</p>
+</footer>
+
+<div class="cur" aria-hidden="true"></div>
+</body>
+</html>
